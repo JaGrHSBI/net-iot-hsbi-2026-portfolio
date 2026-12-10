@@ -58,7 +58,7 @@ See [Svens Task 1](https://github.com/Svenjjamin/net-iot-hsbi-2026-portfolio/tre
 [Pressed Button](./pictures/Task2_4-pressed.jpg)  
 [Break](./pictures/Task2_5-photo.jpg)  
 
-[Svens Task 2](https://github.com/Svenjjamin/net-iot-hsbi-2026-portfolio/tree/main/Module05#task-02)
+[Svens Task 2](https://github.com/Svenjjamin/net-iot-hsbi-2026-portfolio/tree/main/Module05#task-02)  
  
 **Proves:** [LG2](#lg2) [LG4](#lg4)  
 
@@ -81,7 +81,7 @@ Also see: [Svens Task 3](https://github.com/Svenjjamin/net-iot-hsbi-2026-portfol
 
 [mqtt-pressed](./pictures/Task4_2.jpg)  
 
-Also see: [Svens Task 4](https://github.com/Svenjjamin/net-iot-hsbi-2026-portfolio/tree/main/Module05#task-04)
+Also see: [Svens Task 4](https://github.com/Svenjjamin/net-iot-hsbi-2026-portfolio/tree/main/Module05#task-04)  
 
 **Proves:** [LG4](#lg4)  
 
